@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raj Kumar ❤️ Anisha</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0b0b12;
+color:#fff;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at top,#ff1744 0%,transparent 35%),
+radial-gradient(circle at bottom,#ff4d6d 0%,transparent 35%);
+opacity:.35;
+z-index:-1;
+}
+
+.section{
+padding:100px 8%;
+}
+
+h2{
+text-align:center;
+font-size:50px;
+color:#ff8fab;
+margin-bottom:50px;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.main-heart{
+position:relative;
+width:220px;
+height:220px;
+background:#ff1744;
+transform:rotate(-45deg);
+animation:heartbeat 1.2s infinite;
+box-shadow:0 0 60px #ff1744;
+}
+
+.main-heart::before,
+.main-heart::after{
+content:'';
+position:absolute;
+width:220px;
+height:220px;
+background:#ff1744;
+border-radius:50%;
+}
+
+.main-heart::before{
+top:-110px;
+left:0;
+}
+
+.main-heart::after{
+left:110px;
+top:0;
+}
+
+.heart-name{
+position:absolute;
+transform:rotate(45deg);
+width:260px;
+top:90px;
+left:5px;
+z-index:5;
+font-size:24px;
+font-weight:bold;
+}
+
+@keyframes heartbeat{
+0%,100%{
+transform:rotate(-45deg) scale(1);
+}
+50%{
+transform:rotate(-45deg) scale(1.1);
+}
+}
+
+.hero h1{
+margin-top:80px;
+font-size:65px;
+font-family:'Dancing Script',cursive;
+color:#ff8fab;
+}
+
+.hero p{
+margin-top:20px;
+max-width:800px;
+line-height:1.8;
+font-size:20px;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+border-radius:50px;
+background:#ff1744;
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+/* COUNTDOWN */
+
+.counter-box{
+max-width:1000px;
+margin:auto;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+padding:40px;
+border-radius:30px;
+box-shadow:0 0 30px rgba(255,23,68,.3);
+text-align:center;
+}
+
+.counter-box h3{
+font-size:35px;
+margin-bottom:10px;
+}
+
+.counter-box p{
+font-size:18px;
+opacity:.9;
+}
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.time-card{
+width:150px;
+height:150px;
+background:rgba(255,255,255,.1);
+border-radius:25px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+box-shadow:0 0 20px rgba(255,255,255,.15);
+}
+
+.time-card span{
+font-size:48px;
+font-weight:bold;
+color:#ff8fab;
+}
+
+.time-card small{
+font-size:18px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:20px;
+transition:.5s;
+box-shadow:0 0 20px rgba(255,255,255,.15);
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* LETTER */
+
+.letter{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,.08);
+padding:40px;
+border-radius:25px;
+backdrop-filter:blur(15px);
+font-size:30px;
+line-height:1.9;
+font-family:'Dancing Script',cursive;
+color:#ffd6d6;
+}
+
+/* PROPOSAL */
+
+.proposal{
+text-align:center;
+}
+
+.proposal h3{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.yes{
+background:#00c853;
+border:none;
+}
+
+.no{
+background:#ff1744;
+border:none;
+margin-left:15px;
+}
+
+button{
+cursor:pointer;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+display:inline-block;
+margin:10px;
+padding:15px 30px;
+border-radius:50px;
+background:white;
+color:#ff1744;
+font-weight:bold;
+text-decoration:none;
+}
+
+/* FLOATING HEARTS */
+
+.float-heart{
+position:fixed;
+font-size:25px;
+animation:float 12s linear infinite;
+pointer-events:none;
+}
+
+@keyframes float{
+0%{
+transform:translateY(110vh);
+opacity:0;
+}
+100%{
+transform:translateY(-120vh);
+opacity:1;
+}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:45px;
+}
+
+h2{
+font-size:35px;
+}
+
+.time-card{
+width:120px;
+height:120px;
+}
+
+.time-card span{
+font-size:35px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+
+<div class="main-heart">
+<div class="heart-name">
+Raj Kumar🤍Anisha Ji
+</div>
+</div>
+
+<h1>Our Love Story</h1>
+
+<p>
+Har din tumhare saath ek nayi khushi lekar aata hai.
+Anisha ji, tum meri zindagi ki sabse khoobsurat wajah ho.
+I Love You Forever ❤️
+</p>
+
+<a href="#counter" class="btn">See Our Journey ❤️</a>
+
+</section>
+
+<section class="section" id="counter">
+
+<h2>❤️ Our Journey Together ❤️</h2>
+
+<div class="counter-box">
+
+<h3>Together Since</h3>
+<p>29 March 2026</p>
+
+<div class="countdown">
+
+<div class="time-card">
+<span id="days">0</span>
+<small>Days</small>
+</div>
+
+<div class="time-card">
+<span id="hours">0</span>
+<small>Hours</small>
+</div>
+
+<div class="time-card">
+<span id="minutes">0</span>
+<small>Minutes</small>
+</div>
+
+<div class="time-card">
+<span id="seconds">0</span>
+<small>Seconds</small>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>📸 Our Memories</h2>
+
+<div class="gallery">
+
+<img src="c:\Users\VIVEK PATEL\Downloads\f.jpg">
+<img src="c:\Users\VIVEK PATEL\Downloads\ezgif-frame-001.jpg">
+<img src="c:\Users\VIVEK PATEL\Downloads\i5aPWNwISdZd1hzslLeTz.1020.IRZXSOY (1).jpg">
+<img src="c:\Users\VIVEK PATEL\Downloads\ezgif-frame-001 (1).jpg">
+<img src="c:\Users\VIVEK PATEL\Downloads\ezgif-frame-001 (2).jpg">
+<img src="c:\Users\VIVEK PATEL\Downloads\ezgif-frame-001 (3).jpg">
+<img src="c:\Users\VIVEK PATEL\Downloads\WhatsApp Image 2026-06-22 at 11.57.42 PM.jpeg">
+<img src="c:\Users\VIVEK PATEL\Downloads\WhatsApp Image 2026-06-22 at 11.57.42 PM (1).jpeg">
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>💌 Love Letter</h2>
+
+<div class="letter">
+
+Meri Pyari Anisha ji,
+
+29 March 2026 ko shuru hui hamari baat aaj meri zindagi ki sabse khoobsurat kahani ban chuki hai.
+
+29 March 2026 ko jab hum mile, tab mujhe ehsaas hua ki kuch log sirf kismat se milte hain.
+
+Tumhari muskaan meri taqat hai,
+Tumhari khushi meri dua hai,
+Aur tumhara saath meri sabse badi daulat hai.
+
+Main har janam tumhe hi chununga.
+
+I Love You Forever ❤️
+
+Tumhara,
+Raj Kumar ❤️
+
+तेरी मुस्कान मेरी पहचान बन गई,
+तेरी खुशी मेरी जान बन गई।
+कुछ इस तरह समा गई हो मेरी जिंदगी में,
+कि हर धड़कन पर बस तेरा ही नाम बन गई। ❤️
+</div>
+
+</section>
+
+<section class="section proposal">
+
+<h2>❤️ A Special Question ❤️</h2>
+
+<h3>Anisha ji, Will You Be Mine Forever?</h3>
+
+<button class="btn yes" id="yesBtn">
+YES ❤️
+</button>
+
+<button class="btn no" id="noBtn">
+NO 😅
+</button>
+
+</section>
+
+<section class="section contact">
+
+<h2>📱 Stay Connected</h2>
+
+<a href="https://www.instagram.com/riyaliveff0?igsh=dnJtdGFzOW11bzVo">
+1st ID Instagram 📸
+</a>
+
+<a href="https://www.instagram.com/alexalive56?igsh=MWVycnpkYXlqdnozag==">
+2ND IDInstagram 📸
+</a>
+
+<a href="https://wa.me/7570085525">
+WhatsApp 💚
+</a>
+
+<a href="">
+7570837195 💚
+</a>
+
+</section>
+
+<script>
+
+/* Relationship Counter */
+
+const loveDate = new Date("March 29, 2026 00:00:00");
+
+function updateCounter(){
+
+const now = new Date();
+const diff = now - loveDate;
+
+const days = Math.floor(diff/(1000*60*60*24));
+
+const hours = Math.floor(
+(diff%(1000*60*60*24))
+/
+(1000*60*60)
+);
+
+const minutes = Math.floor(
+(diff%(1000*60*60))
+/
+(1000*60)
+);
+
+const seconds = Math.floor(
+(diff%(1000*60))
+/
+1000
+);
+
+document.getElementById("days").innerHTML = days;
+document.getElementById("hours").innerHTML = hours;
+document.getElementById("minutes").innerHTML = minutes;
+document.getElementById("seconds").innerHTML = seconds;
+
+}
+
+setInterval(updateCounter,1000);
+updateCounter();
+
+/* Floating Hearts */
+
+for(let i=0;i<50;i++){
+
+let heart=document.createElement("div");
+
+heart.classList.add("float-heart");
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=
+(Math.random()*25+15)+"px";
+
+heart.style.animationDuration=
+(Math.random()*8+6)+"s";
+
+document.body.appendChild(heart);
+
+}
+
+/* Proposal Buttons */
+
+document.getElementById("yesBtn")
+.addEventListener("click",()=>{
+
+alert("❤️ Raj Kumar & Anisha Forever ❤️");
+
+});
+
+const noBtn=document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+
+noBtn.style.position="absolute";
+
+noBtn.style.left=
+Math.random()*80+"%";
+
+noBtn.style.top=
+Math.random()*80+"%";
+
+});
+
+</script>
+
+</body>
+</html>
